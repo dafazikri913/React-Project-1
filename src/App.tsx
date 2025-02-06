@@ -1,51 +1,36 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
 import "./App.css";
+import Navbar from "./Component/Navbar";
 
 function App() {
-  const [count, setCount] = useState(0);
+  const name = "dafay";
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100 text-gray-900">
-        <h1 className="text-4xl font-bold text-blue-600">
-          Hello, React + Tailwind! test
+      {/* Navbar */}
+      <Navbar />
+
+      {/* Konten Utama */}
+      <div className="flex flex-col items-center justify-center min-h-screen bg-black text-white">
+        {/* Teks utama dengan stroke putih dan sedikit turun */}
+        <h2 className="text-3xl font-bold text-cyan mt-10">
+          Ini adalah {name}
+        </h2>
+
+        <h1 className="text-2xl font-bold mt-5">
+          My Name Is Dafa Asrofil Zikri
         </h1>
-        <p className="mt-4 text-lg">Tailwind CSS sudah berhasil dipasang 🚀</p>
-        <button>we</button>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          <p>
-            <button
-              type="button"
-              className="text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">
-              Cyan to Blue
-            </button>
-          </p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-        <button className="bg-cyan-500 shadow-lg shadow-cyan-500/50 ...">
-          Subscribe
+        <br />
+
+        <div className="flex flex-col items-center space-y-2 p-4 bg-white shadow-md rounded-lg text-black">
+          <div className="text-purple-500 text-lg font-semibold">01</div>
+          <div className="text-purple-500 text-lg font-semibold">02</div>
+          <div className="text-purple-500 text-lg font-semibold">03</div>
+        </div>
+
+        <button className="bg-gradient-to-r from-cyan-500 to-blue-500 text-white px-4 py-2 mt-4 rounded-[5px] shadow-lg hover:scale-105 transition">
+          HELLO
         </button>
       </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-      <h2>woi</h2>
     </>
   );
 }
